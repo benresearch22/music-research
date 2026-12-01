@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Benjamin Oh: research in computational musicology.">
+<title>Benjamin Oh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#ffffff; --ink:#1a1a1a; --soft:#555555; --rule:#dddddd; --link:#1a1a1a; --underline:#9a9a9a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161616; --ink:#e6e6e6; --soft:#a3a3a3; --rule:#333333; --link:#e6e6e6; --underline:#777777; color-scheme:dark; } }
+:root[data-theme="dark"] { --bg:#161616; --ink:#e6e6e6; --soft:#a3a3a3; --rule:#333333; --link:#e6e6e6; --underline:#777777; color-scheme:dark; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Source Serif 4", Georgia, "Times New Roman", serif; font-size:18px; line-height:1.6; }
+main { max-width:700px; margin:0 auto; padding:72px 16px 96px; }
+h1 { font-size:2.3rem; font-weight:600; letter-spacing:-0.01em; line-height:1.15; margin:0 0 6px; }
+.affil { color:var(--soft); margin:0 0 4px; }
+main > .links { margin:0 0 36px; }
+h2 { font-size:.82rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); margin:56px 0 20px; padding-bottom:8px; border-bottom:1px solid var(--rule); }
+h3 { font-size:1rem; font-weight:600; margin:24px 0 8px; }
+p { margin:0 0 14px; }
+a { color:var(--link); text-decoration:underline; text-decoration-color:var(--underline); text-underline-offset:3px; text-decoration-thickness:1px; }
+a:hover { text-decoration-color:var(--ink); }
+article { margin:0 0 40px; }
+article h3 { font-size:1.08rem; line-height:1.35; margin:0 0 4px; }
+.venue { font-style:italic; color:var(--soft); font-size:.95rem; margin:0 0 12px; }
+.links { font-size:.95rem; }
+article .links a + a, .links a { margin-right:2px; }
+ol.pubs { padding-left:1.4em; margin:0; }
+ol.pubs li { margin:0 0 12px; padding-left:4px; }
+@media (max-width: 560px) { body { font-size:17px; } main { padding-top:48px; } h1 { font-size:1.9rem; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Benjamin Oh</h1>
+<p class="affil">Computational Musicology &middot; Lynbrook High School, San Jose, CA</p>
+<p class="links"><a href="mailto:benoh893@gmail.com">benoh893@gmail.com</a> &middot; <a href="https://github.com/benresearch22">GitHub</a></p>
+
+<p>I study music through the lens of mathematics and computer science, with a particular interest in how musical structure emerges from the interplay of rules and randomness. Using Mozart&rsquo;s Musical Dice Game as a testbed, my research explores how explicit compositional constraints and AI-generated material shape both local and cross-phrase relationships in music. I use computational models to reveal hidden structural patterns, trace the unintended effects of compositional rules, and make AI-assisted composition more intentional and interpretable.</p>
+
+<h2>Research</h2>
+
+<article>
+<h3>Rolling Musical Dice Again: How Explicit Rules and AI-Generated Measures Shape the Music</h3>
+<p class="venue">Independent research project &middot; mentor: Hee Yun Kim, Ph.D. &middot; submitted to the Regeneron Science Talent Search 2027</p>
+<p>Although generative AI can produce convincing music, it often provides little insight into why the AI structures a piece as it does or how that structure could be changed deliberately. This project develops an interpretable framework for AI-assisted composition based on Mozart's musical dice game (K.516f). The framework separates a diffusion model, which generates candidate measures, from a rule-based assembler that determines which candidates fit each slot. This process filled all 176 cells of a new dice table.</p>
+<p>Mozart's original table shared short melodic patterns about 2.4 times as often at corresponding positions in its two phrases as elsewhere. Tables built with related seeds at those positions concentrated shared patterns there, while tables built from unrelated seeds did not, and swapping two seeds moved the sharing to where the seeds had moved. In a separate experiment, selecting measures for harmonic fit increased melodic repetition even though the rule did not require it.</p>
+<p class="links"><a href="https://benresearch22.github.io/mozartDice/">Listening examples</a></p>
+</article>
+
+<article>
+<h3>Why Random Music Works: A Pitch-Class Space Account of Coherence in Mozart's Musikalisches Würfelspiel</h3>
+<p class="venue">International Conference on Computational and Cognitive Musicology (ICCCM) 2026, peer-reviewed poster &middot; first author, with Hee Yun Kim, Ph.D.</p>
+<p>Why does a minuet assembled by rolling dice sound coherent? Comparing the pitch-class content of the dice-game measures with minuets by Haydn, Beethoven, Schubert and Mozart's own string quartets showed that the dice-game measures stay within a narrow tonal region (88.6% of Minuet measures in D major and closely related keys, 92.7% of Trio measures in G major), while changes of octave register supply variety. In a listening pilot with 20 participants, the original dice-game music was rated more natural than versions with measures transposed out of key.</p>
+<p><b>My role:</b> first author. I collected the scores, carried out the computational analysis, designed and ran the listening experiment, analyzed the data and wrote the paper; Dr. Kim advised on music history and theory.</p>
+<p class="links"><a href="posters/ICCCM2026_Oh_Kim_poster.pdf">Poster (PDF)</a> &middot; <a href="https://www.uni-wuerzburg.de/fileadmin/43140000/2026/ICCCM26_BookOfAbstracts.pdf#page=77">Abstract (Book of Abstracts, p. 77)</a></p>
+</article>
+
+<article>
+<h3>Uncovering the Evolution of Music: A Segmentation and Representation Learning Framework for Cross-Composer Analysis of Musical Structure</h3>
+<p class="venue">International Conference on Computational and Cognitive Musicology (ICCCM) 2026, peer-reviewed poster &middot; co-first author with Benjamin Zhang</p>
+<p>Can a composer's structural voice be measured through how musical ideas repeat and return? Scores by Beethoven, Brahms, Wagner and Schoenberg were turned into graphs of note events, divided into segments, and grouped into learned motif types with a contrastive encoder. Beethoven and Brahms were the closest pair tested: their motif distributions were the most similar of the pairs compared, and they shared the same set of motif types. The clearest difference was that Brahms's material returned after longer gaps.</p>
+<p><b>My role:</b> co-first author. I collected and preprocessed the symbolic music data, implemented the graph-based segmentation and representation learning, analyzed the recurrence patterns, interpreted the results and wrote the paper.</p>
+<p class="links"><a href="posters/ICCCM2026_Oh_Zhang_poster.pdf">Poster (PDF)</a> &middot; <a href="https://www.uni-wuerzburg.de/fileadmin/43140000/2026/ICCCM26_BookOfAbstracts.pdf#page=99">Abstract (Book of Abstracts, p. 99)</a> &middot; <a href="https://github.com/Jumperplayercoo/Cross_Composer_Musical_Structure">Code and data</a></p>
+</article>
+
+<h2>Papers and presentations</h2>
+<h3>Submitted</h3>
+<ol class="pubs">
+<li>B. Oh, "Rolling Musical Dice Again: How Explicit Rules and AI-Generated Measures Shape the Music," research report submitted to the Regeneron Science Talent Search 2027.</li>
+</ol>
+<h3>Peer-reviewed conference presentations</h3>
+<ol class="pubs">
+<li>B. Oh and H. Y. Kim, "Why Random Music Works: A Pitch-Class Space Account of Coherence in Mozart's Musikalisches Würfelspiel," in <i>Book of Abstracts, 4th International Conference on Computational and Cognitive Musicology (ICCCM)</i>, Würzburg, Germany, Sept. 21–23, 2026, p. 77. Poster.</li>
+<li>B. Oh* and B. Zhang*, "Uncovering the Evolution of Music: A Segmentation and Representation Learning Framework for Cross-Composer Analysis of Musical Structure," in <i>Book of Abstracts, 4th International Conference on Computational and Cognitive Musicology (ICCCM)</i>, Würzburg, Germany, Sept. 21–23, 2026, p. 99. Poster. (*Equal contribution.)</li>
+</ol>
+
+<h2>About</h2>
+<p>I am a clarinetist, currently co-principal clarinet of the Golden State Youth Orchestra. My work on the dice game began as an attempt to write new pieces for clarinet with Mozart's dice-game method.</p>
+</main>
+</body>
+</html>
